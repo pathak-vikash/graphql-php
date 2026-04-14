@@ -1,6 +1,6 @@
 {
     "require": {
-        "webonyx/graphql-php": "^0.13.8"
+        "webonyx/graphql-php": "^15.31.5"
     },
     "autoload-dev": {
         "psr-4": {
